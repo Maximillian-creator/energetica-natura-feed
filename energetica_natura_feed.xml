@@ -777,7 +777,7 @@
     <price>30.43</price>
     <compare_at_price/>
     <available>true</available>
-    <quantity>5</quantity>
+    <quantity>100</quantity>
     <handle>cytozyme-lv</handle>
     <image>https://www.energeticanatura.com/sites/default/files/product-attachments/16b7ead6-7d6c-4f9a-b60e-7d59dd437310~128.jpg</image>
   </product>
@@ -834,7 +834,7 @@
     <available>true</available>
     <quantity>100</quantity>
     <handle>cytozyme-pthpt</handle>
-    <image>https://www.energeticanatura.com/sites/default/files/product-attachments/9bf12dd3-329f-4050-80e9-a177e63343e6~127.png</image>
+    <image>https://www.energeticanatura.com/sites/default/files/product-attachments/e7022812-0901-4df6-8c35-50c682f26bd5~151.png</image>
   </product>
   <product>
     <sku>GL5090</sku>
@@ -1481,7 +1481,7 @@
     <price>24.12</price>
     <compare_at_price/>
     <available>true</available>
-    <quantity>5</quantity>
+    <quantity>100</quantity>
     <handle>mo-zyme</handle>
     <image>https://www.energeticanatura.com/sites/default/files/product-attachments/bffb2078-9a44-4401-9d31-674904caebab~127.jpg</image>
   </product>
@@ -1679,7 +1679,7 @@
     <price>46.38</price>
     <compare_at_price/>
     <available>true</available>
-    <quantity>5</quantity>
+    <quantity>100</quantity>
     <handle>pneuma-zyme</handle>
     <image>https://www.energeticanatura.com/sites/default/files/product-attachments/912bb83a-7d31-4bcb-82b0-a5b7fd0e99ee~127.png</image>
   </product>
