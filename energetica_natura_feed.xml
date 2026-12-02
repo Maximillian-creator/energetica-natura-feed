@@ -73,7 +73,7 @@
     <price>50.34</price>
     <compare_at_price/>
     <available>true</available>
-    <quantity>100</quantity>
+    <quantity>5</quantity>
     <handle>adek-mulsion</handle>
     <image>https://www.energeticanatura.com/sites/default/files/product-attachments/0397a352-c24e-4d88-853a-bb3878f74365~151.png</image>
   </product>
@@ -865,7 +865,7 @@
     <price>51.11</price>
     <compare_at_price/>
     <available>true</available>
-    <quantity>100</quantity>
+    <quantity>5</quantity>
     <handle>dk-mulsion</handle>
     <image>https://www.energeticanatura.com/sites/default/files/product-attachments/411f8e27-9f5d-4e0e-9d1e-ad170655c0b8~127.png</image>
   </product>
@@ -876,7 +876,7 @@
     <price>24.93</price>
     <compare_at_price/>
     <available>true</available>
-    <quantity>100</quantity>
+    <quantity>5</quantity>
     <handle>d-mulsion-forte-caps-vitamine-d</handle>
     <image>https://www.energeticanatura.com/sites/default/files/product-attachments/d0d92e5f-4353-466f-97d7-d6fec385c245~127.png</image>
   </product>
@@ -1189,6 +1189,28 @@
     <image>https://www.energeticanatura.com/sites/default/files/product-attachments/24c0341c-43aa-4173-9b47-30a0418021a2~127.png</image>
   </product>
   <product>
+    <sku>PAK001</sku>
+    <barcode/>
+    <title>Immunity Bundle</title>
+    <price>45.20</price>
+    <compare_at_price/>
+    <available>true</available>
+    <quantity>100</quantity>
+    <handle>immunity-bundle</handle>
+    <image>https://www.energeticanatura.com/sites/default/files/product-attachments/d39dd35b-63bb-4631-a26b-117a5e39d981~151.png</image>
+  </product>
+  <product>
+    <sku>PAK002</sku>
+    <barcode/>
+    <title>Immunity Forte Bundle</title>
+    <price>93.46</price>
+    <compare_at_price/>
+    <available>true</available>
+    <quantity>100</quantity>
+    <handle>immunity-forte-bundle</handle>
+    <image>https://www.energeticanatura.com/sites/default/files/product-attachments/6a353dbe-a0e4-4828-84e6-5ff16ddfecfe~151.png</image>
+  </product>
+  <product>
     <sku>EN0397</sku>
     <barcode>08718144241242</barcode>
     <title>Immunity Kids</title>
@@ -1275,6 +1297,28 @@
     <quantity>100</quantity>
     <handle>kapparest</handle>
     <image>https://www.energeticanatura.com/sites/default/files/product-attachments/e74daf06-047c-4217-8a83-6d4e1fe8b3eb~144.jpg</image>
+  </product>
+  <product>
+    <sku>PAK004</sku>
+    <barcode/>
+    <title>Kids Daily Essentials Bundle</title>
+    <price>57.93</price>
+    <compare_at_price/>
+    <available>true</available>
+    <quantity>100</quantity>
+    <handle>kids-daily-essentials-bundle</handle>
+    <image>https://www.energeticanatura.com/sites/default/files/product-attachments/0bb7b385-8a1d-41d5-ba3a-11dc02eac13c~151.png</image>
+  </product>
+  <product>
+    <sku>PAK003</sku>
+    <barcode/>
+    <title>Kids Immunity Bundle</title>
+    <price>38.25</price>
+    <compare_at_price/>
+    <available>true</available>
+    <quantity>100</quantity>
+    <handle>kids-immunity-bundle</handle>
+    <image>https://www.energeticanatura.com/sites/default/files/product-attachments/765d8205-af72-4a2b-8917-ed5b5e064e49~151.png</image>
   </product>
   <product>
     <sku>EN0191</sku>
