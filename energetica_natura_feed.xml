@@ -403,7 +403,7 @@
     <price>50.25</price>
     <compare_at_price/>
     <available>true</available>
-    <quantity>100</quantity>
+    <quantity>5</quantity>
     <handle>bi-omega-500</handle>
     <image>https://www.energeticanatura.com/sites/default/files/product-attachments/6e01d974-3f7a-45e3-a717-2c77e31db4dc~127.jpg</image>
   </product>
@@ -942,7 +942,7 @@
     <price>48.44</price>
     <compare_at_price/>
     <available>true</available>
-    <quantity>100</quantity>
+    <quantity>5</quantity>
     <handle>e-mulsion-200-vitamine-e</handle>
     <image>https://www.energeticanatura.com/sites/default/files/product-attachments/cd2f783e-b61d-4b0c-8142-001f65ee3ec3~128.jpg</image>
   </product>
@@ -1192,7 +1192,7 @@
     <sku>PAK001</sku>
     <barcode/>
     <title>Immunity Bundle</title>
-    <price>45.20</price>
+    <price>45.75</price>
     <compare_at_price/>
     <available>true</available>
     <quantity>100</quantity>
@@ -1239,7 +1239,7 @@
     <price>64.04</price>
     <compare_at_price/>
     <available>true</available>
-    <quantity>100</quantity>
+    <quantity>5</quantity>
     <handle>immunozyme-forte</handle>
     <image>https://www.energeticanatura.com/sites/default/files/product-attachments/52a52d66-197f-41af-96bb-9fd1da8b376b~127.png</image>
   </product>
@@ -1745,7 +1745,7 @@
     <price>49.39</price>
     <compare_at_price/>
     <available>true</available>
-    <quantity>100</quantity>
+    <quantity>5</quantity>
     <handle>potassium-hp</handle>
     <image>https://www.energeticanatura.com/sites/default/files/product-attachments/79ab78fc-89a2-4d66-ab24-3ec15ecb6444~127.png</image>
   </product>
